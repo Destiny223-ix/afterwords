@@ -1,0 +1,40 @@
+{
+  "name": "afterwords",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "test": "node scripts/test-sqlite.mjs",
+    "test:live": "node --test tests/*.test.mjs",
+    "admin": "node scripts/make-admin.mjs",
+    "backup": "node scripts/backup-sqlite.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "0.8.0",
+    "@supabase/supabase-js": "2.109.0",
+    "better-sqlite3": "11.10.0",
+    "lucide-react": "0.468.0",
+    "next": "15.5.31",
+    "pg": "8.23.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "postcss": "8.5.35"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "4.1.7",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "22.15.3",
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.2",
+    "tailwindcss": "4.1.7",
+    "typescript": "5.8.3"
+  }
+}
